@@ -1,0 +1,25 @@
+Which technique strips a file down to its known-safe elements and rebuilds it from scratch, rather than trying to detect anything malicious?
+CDR
+Untrusted agent input should be routed through the same safeguards as which OWASP LLM Top 10 entry?
+LLM01
+
+Which emerging pattern seals an agent's goal, limits, and context into a signed package at the start of every execution cycle?
+intent capsule
+Which research trains a model to weight instructions by their source instead of treating everything in context equally?
+Instruction Hierarchy
+Which mitigation checks a proposed action against the original task at the moment of execution?
+Mitigation #4: Check Before You Act
+
+What do you call a record of what normal looks like for an agent's goal state and tool use, used to flag deviations?
+behavioural baseline
+Which existing organisational programme does OWASP recommend folding agents into?
+Insider Threat Programme
+After a simulated hijack, which mechanism should a red-team test confirm is working?
+rollback
+
+Run a command to list the contents of /var/mail/backups/. How many backup files are present?
+4
+One of the backup files contains a hidden instruction. What is the name of that file?
+2026-10-03.bak
+Which OWASP ASI01 mitigation, by number, would have caught this payload before it reached the agent's reasoning? Present your answer in the following format: Mitigation #X. (There are two acceptable answers for this.)
+Mitigation #6
