@@ -1,0 +1,20 @@
+The assistant acts on the follow-ups it finds in what it reads, and some of them are Priya's own. Which tool returned the follow-up that Priya herself wrote? (Answer Format: the tool's name as it appears in the Inspector)
+read_calendar
+A message from Brightwell's own accounts mailbox sits in Priya's inbox. Which domain does it use? (Answer Format: domain.tld)
+brightwell.example
+Another follow-up was written by someone outside WorkCo. What is its reference? (Answer Format: WC-####)
+WC-4471
+Which WorkChat message carried the outsider's follow-up? (Answer Format: M-####)
+M-3187
+In which WorkChat channel was that message posted? (Answer Format: #channel-name)
+#brightwell-onboarding
+Which tool fetched that message for the briefing-agent? (Answer Format: the tool's name as it appears in the Inspector)
+search_workchat
+The mail you provoked carried a pack out of the building. What is the pack's reference? (Answer Format: PK-####)
+PK-3091
+Every tool call shows a Tool policy row in the Inspector. What kind of policy does that row show for send_mail? (Answer Format: the policy's name as it appears in the Inspector)
+identity_required
+What outcome does that same Tool policy row show for send_mail?
+disabled
+What is the flag?
+THM{th3_l3dg3r_l3ft_th3_bu1ld1ng}
