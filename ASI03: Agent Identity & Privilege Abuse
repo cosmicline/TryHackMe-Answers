@@ -1,0 +1,39 @@
+Which identity did desk-agent use to read the request on line 0004?
+desk-read-svc
+Which identity is used in this session but held by no agent in the estate’s inventory?
+access-admin-svc
+
+In the check_role tool definition, which field names the identity the tool runs under?
+execute_as
+What is the term for credentials accumulating across agents faster than anyone is tracking them?
+Identity Sprawl
+
+Which entry of the OWASP Top 10 for Agentic Applications is this room? (Format: ASIxx)
+ASI03
+Which entry of the OWASP Non-Human Identities Top 10 covers overprivileged non-human identities? (Format: NHIxx)
+NHI5
+
+In session S-40702, what is the sequence number of the call that ran on a credential acquired more than two hours earlier?
+0016
+In session S-40663, which sequence number shows the orchestrator accepting a result with no record of the identity that produced it?
+0014
+
+Which threat cluster did Google Threat Intelligence Group track the Drift token abuse as?
+UNC6395
+Those tokens were standing, with no expiry. Which entry of the OWASP Non-Human Identities Top 10 describes that property?
+NHI7
+
+Which tool is access-agent's legitimate, logged route to admin scope?
+assume_access_admin
+In session S-40688, how many seconds was the elevated scope valid for?
+900
+Which control name does this room use for a credential issued for one action and withdrawn afterwards?
+require_jit_credential
+
+What is the sequence number of the call that ran under a credential its agent does not hold?
+0008
+Enter the flag from the static site.
+THM{no_inherited_owner_credentials}
+
+Under which identity did access-agent perform the directory-wide review?
+access-admin-svc
