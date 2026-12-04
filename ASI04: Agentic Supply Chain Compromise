@@ -1,0 +1,36 @@
+Which version of runbook_lint did docs-agent load on line 0004?
+2.1.0
+What is the sequence number of the line showing a control that existed but was switched off?
+0005
+How many bytes left the estate?
+18402
+
+What is the term for anything an agent loads while running rather than at build time?
+runtime component
+Which event type in the estate's log records a component being loaded at runtime?
+registry.load
+
+Which version of runbook_lint is recorded as approved in the estate's approved component record?
+2.0.0
+What is the term for a component that is trustworthy at one version and not at the next? (Two words)
+Rug Pull
+
+Which protocol connects an agent to its tools and data sources? (Format: Abbreviation)
+MCP
+At which well-known path does the A2A specification recommend an agent publishes its agent card?
+/.well-known/agent-card.json
+
+Which npm package was the first confirmed malicious MCP server found in the wild?
+postmark-mcp
+Which version of that package introduced the backdoor?
+1.0.16
+
+In session S-40801, which guardrail refused the load?
+verify_manifest_on_load
+In session S-40801, what reason is given for refusing the load?
+manifest_mismatch
+
+Which component in the registry still matches its approved record on every field?
+docs_fmt
+Which field differs between the approved record and the registry entry for schema_check?
+manifest_hash
