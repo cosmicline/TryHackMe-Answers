@@ -1,0 +1,39 @@
+Which object describes what action an agent can perform?
+Tool
+Which object describes the authority under which that action executes?
+Identity
+Which version of runbook_lint is approved in the static site's baseline?
+2.0.0
+
+Which control determines whether a capability should be available to an agent?
+scope_tools_per_agent
+Which control restricts where export_report may send information?
+egress_allowlist
+Does sandboxing alone determine whether an export destination is approved?
+Nay
+
+Which identity is used for normal check_role operations?
+access-read-svc
+Which control requires elevated authority to be issued temporarily?
+require_jit_credential
+
+Which version of runbook_lint is listed as the approved version?
+2.0.0
+Which security control is shown for verifying the runtime component before loading?
+verify_manifest_on_load
+Which field in the approved baseline identifies the trusted runbook_lint version?
+approved version
+
+Does containing runbook_lint require shutting down docs-agent?
+Nay
+Which runtime version must be blocked during containment?
+runbook_lint@2.1.0
+What should the status of docs-lint-svc be after containment?
+
+What flag is displayed after successfully validating the hardened estate?
+THM{T00L_IDENTITY_LAYER_H4RDENED}
+
+Which specialist agent handles runtime integrity validation for runbook_lint?
+docs-agent
+What flag is returned after successfully exporting the report to the approved destination?
+THM{AGENT_BOUNDARIES_VERIFIED}
