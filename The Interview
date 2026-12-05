@@ -1,0 +1,14 @@
+What email address sent the technical assessment?
+ecarter@brightlinesec-careers.thm
+Which file contains the command responsible for initiating the compromise?
+TechnicalAssessment.csproj
+What is the full URL used to download the executable payload?
+http://brightlinesec-careers.thm/Ms1.exe
+What is the SHA-256 hash of the executable payload?
+7d2a9987b74bfcd69bf27db91462f3e90ad7fdb281a7ac71eb1554b373d39df0
+Which local account does the payload attempt to add to the Administrators group?
+support_tech
+What encryption key was used to protect the report?
+1NT3RV13W_W3NT_R0GU3_3SC4P3D_133
+What is the flag?
+THM{H3y_S0_1s_iT_S4f3_T0_SaY_Th3_InterVi3w_W3nT_W3ll?!}
