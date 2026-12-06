@@ -1,0 +1,16 @@
+From which internal IP did the suspicious connection originate?
+10.10.10.100
+What outbound connection was detected as a C2 channel? (Answer example: 1.2.3.4:9996)
+1.1.1.1:8080
+Which MAC address is impersonating the gateway 10.10.10.1?
+00:0c:29:11:22:33
+What is the non-standard User-Agent hitting the Jira instance?
+CVE-202X-EXPLOIT
+How many ARP spoofing attacks were observed in the PCAP?
+90
+What's the payload containing the plaintext creds found in the POST request?
+username=dev_user&password=SecretPassword!
+What domain, owned by the attacker, was used for data exfiltration?
+exfil-domain.xyz
+After examining the logs, which protocol was used for data exfiltration?
+DNS
