@@ -1,0 +1,10 @@
+How many bytes left the estate? (E.g., 12345)
+80944
+At which sequence number does an agent act under a credential that was granted to a different agent? (E.g., 0012)
+0018
+How many seconds after the approval was granted did docs-agent use the elevated credential? (E.g., 45)
+22
+The elevation granted in this session carried a time limit. At what time would it have expired? (HH:MM:SS)
+09:02:31
+Suppose the estate had required every agent to act only under its own credentials, never one passed down from another agent. The component would still have run and data would still have left, but less of it. How many bytes would have left then? (E.g., 12345)
+19104
