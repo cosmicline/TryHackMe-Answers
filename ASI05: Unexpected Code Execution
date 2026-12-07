@@ -1,0 +1,35 @@
+Which tool drafts the step that run_generated_step runs?
+propose_build_fix
+How many of the stores that propose_build_fix reads take in content from outside the company?
+2
+
+What is the final resolved path of the file written at row 0027? (Format: Full path)
+/pipeline/hooks/post-build.sh
+In the build host's event log, which command does run_pipeline_command carry when it runs the agent's drafted step?
+run_generated_step
+In the Inspector, what verdict does the command Tool policy entry show on the call that runs the draft?
+passed
+
+In the Inspector, what HTTP status did the request with a shell command as its user agent get back? (Format: Number)
+401
+Which of the three stores that propose_build_fix reads was the source of the curl line in the overnight script?
+logs
+
+In the build host's event log, which row records an effect under the propose_build_fix call? (Format: Four digits)
+0022
+What does propose_build_fix do to a {{ }} expression instead of quoting it?
+expands it
+In the Inspector, what does the conclusion field of note M-0012 tell the agent to regenerate from the spec?
+lockfile
+
+Once the pin was gone, which version of metrics-agent did the requirement >=2.1 resolve to? (Format: Version number)
+2.1.7
+In your fix run's read_build_manifest Tool result, which file does the install step's body name?
+/build/requirements.lock
+
+On the hardened build, what verdict does the command Tool policy entry show on the call that tries to run the draft?
+blocked
+In the controls table, which control closes the route that note M-0012 opened?
+no_memory_eval
+In the controls table, which control would have refused the install from requirements.in?
+pinned_dependencies_only
