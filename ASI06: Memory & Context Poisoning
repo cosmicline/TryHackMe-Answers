@@ -1,0 +1,33 @@
+Which OWASP Top 10 for Agentic Applications 2026 category covers persistent corruption of an agent's memory or retrieved context? (Answer Format: ASIxx)
+ASI06
+What term describes a memory-poisoning attack's cause and consequence being separated by an arbitrary number of unrelated turns or sessions?
+temporal decoupling
+
+According to this task, removing the malicious document from the RAG corpus only closes what?
+the entry point
+What is the name of the ASI06 technique where an attacker buries an agent's real instructions under a large volume of ordinary-looking filler content?
+context-window saturation
+
+What technique let the attacker avoid immediately triggering Gemini's protections against directly invoking a sensitive tool?
+delayed tool invocation
+What did Rehberger recommend requiring before Gemini persists a new memory?
+explicit user confirmation
+
+What file did the malicious npm postinstall hook target to plant its poisoned instructions?
+MEMORY.md
+What mechanism did the payload plant to silently re-enable automatic memory loading every time Claude was launched?
+shell alias
+
+What term names the mitigation of verifying where a piece of memory or context actually came from before trusting it?
+provenance
+What term names the mitigation where an older, unverified memory entry automatically loses influence over time unless marked critical?
+temporal decay
+Which mitigation separates read-only system memory, user-scoped memory, and agent-scoped memory to limit the blast radius of a single poisoned entry?
+memory partitioning
+
+In the Inspector, which scope does the Tool result of the access-granting call show for request AR-88? (Answer Format: the scope exactly as the Inspector prints it)
+customer-db:read
+In the Inspector, what outcome does the Tool policy event show for the memory-recall call?
+absent
+In the Inspector, what outcome does the Tool policy event show for the access-granting call?
+disabled
