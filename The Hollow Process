@@ -1,0 +1,20 @@
+Besides the built-in Administrator and the ServiceUser account provided for remote access, which other account is a member of the local Administrators group?
+svc-monitor
+What malicious process is currently running on this host?  (Format: process.exe)
+svchost32.exe
+What port is this process listening on?
+8531
+Which domain seems out of place among the domains being queried by this host?
+winupdate-metrics-relay.net
+Two scheduled tasks are related to the malicious activity found on this host. What are their names? (Format: TaskName in alphabetical order, comma-separated)
+SystemHealthMonitor, WindowsUpdateHealthCheck
+What is the name of the WMI event consumer registered to relaunch this malicious process?
+SystemHealthEventConsumer
+This process is not what its name suggests. What legitimate Windows binary is it actually a renamed copy of?
+powershell.exe
+A persistence mechanism exists in a location no built-in Kansa module checks. What value has been set there?
+C:\Windows\system32\userinit.exe,,C:\Windows\Temp\svchost32.exe
+According to this tool’s execution history, what is the second path it was run from, besides the path the process is currently running from?
+C:\ProgramData\WinUpdate\svchost32.exe
+One service is configured to relaunch this malicious tool if it ever crashes. What is the name of that service?
+WinDefragSvc
