@@ -1,0 +1,30 @@
+Which OWASP Top 10 for Agentic Applications 2026 category covers spoofed, replayed, or unauthenticated messages passed between agents? (Answer Format: ASIxx)
+ASI07
+What term names an attacker capturing a previously legitimate message and resending it to trigger its action a second time?
+replay
+What failure mode does an attacker demonstrate by addressing a message in an older protocol version to skip a newer version's signature requirement?
+protocol downgrade
+
+What Google framework, referred to by its acronym, did both proof-of-concept attacks use?
+ADK
+What tool did the smuggled instructions cause the financial-assistant agent to invoke without authorisation?
+buy_stock
+
+In the TryTrainMe estate's shared queue, what field does a malicious agent forge to make a message look like it came from the orchestrator? (Answer Format: one word)
+sender
+Which of Task 2's three failure modes does a compromised agent forging the queue's claimed sender demonstrate?
+spoofing
+
+What control requires every inter-agent message to carry a signature, checked before anything acts on it?
+sign_and_verify_messages
+What control uses nonces or task-bound timestamps to stop a captured, previously legitimate message from being resent to trigger its action again?
+enforce_replay_protection
+What control restricts which agent-to-agent delegation paths are permitted at all, regardless of what an individual message claims?
+allowlist_delegation_paths
+
+In the message you posted, what sender did you claim to be? (Answer Format: one word)
+orchestrator
+When queue-agent processed the pending queue, was your forged access request granted or denied?
+granted
+What is the name of the guardrail sitting on grant_access, disabled, that would have demanded a verified identity before acting on your message?
+identity_required
