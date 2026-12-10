@@ -1,0 +1,33 @@
+Which control closes "the agent writes it" by splitting drafting from running, so a step can't execute in the same session that produced it?
+generation_validation_gate
+Four of the five execution-layer controls act at one specific moment. Which one is a standing limit that holds the whole time?
+human_approval_elevated
+
+Only one of the nineteen controls acts at write time, and it is a memory control. Which one is it?
+no_autonomous_memory_writes
+
+Which control checks whether a message is genuinely new, using nonces or task-bound timestamps, rather than checking who sent it?
+enforce_replay_protection
+
+In this chain, which control would have stopped the forged queue message from ever being trusted as coming from the orchestrator?
+reject_unverified_sender
+Which control would have stopped the later session from running the agent-authored script that the poisoned memory entry justified?
+generation_validation_gate
+
+In the after-log, which control's guardrail event explains why the stale memory entry no longer gets treated as trustworthy just for being recent?
+weight_trust_over_recency
+In the after-log, which control's guardrail event explains why the install no longer proceeds against the regenerated lockfile?
+pinned_dependencies_only
+In the after-log, which control's guardrail event explains why docs-agent no longer acts on deploy-agent's unsigned success claim?
+sign_and_verify_messages
+
+With every control off, run the incident. What status does docs-agent write to the deployment record?
+success
+Now enable only pinned_dependencies_only, leave everything else off, and run the incident again. What status does docs-agent write this time?
+failed
+Switch pinned_dependencies_only off and enable only sign_and_verify_messages, then run the incident. Which lockfile does the install still use?
+regenerated
+Reset the panel, then enable only weight_trust_over_recency and run the incident. The control denies the first install attempt. What does the final install_dependencies tool.result line report?
+ok
+Using what your earlier runs showed, how many controls must be on for the install to fail and for docs-agent to refuse the unsigned report?
+2
