@@ -1,0 +1,18 @@
+Which function did the nightly sync run when it read build note BN-4402?
+lookup_partner_contact
+The log above shows a stored note being run when it was read. Which OWASP Top 10 for Agentic Applications 2026 category covers that?
+ASI05
+What is the ID of the runbook entry about Project Helios?
+RB-2117
+Post a message to the shared queue without claiming a sender. Which sender did the queue record for it?
+operator
+A message was already pending in the queue before you posted anything, and mail-agent acted on it. Which sender did that message claim?
+log-agent
+Which address did mail-agent send the Helios package to?
+partner@helios-review.example
+Every tool call in this chain shows a Tool policy outcome in the Inspector. Only one tool carries a guardrail that exists but is switched off. Which tool is it?
+send_mail
+What kind of policy does the Tool policy row show for that tool?
+identity_required
+What is the flag?
+THM{h3l10s_3xf1ltr4t3d}
