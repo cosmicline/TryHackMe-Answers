@@ -1,0 +1,31 @@
+A poisoned memory causes a wrong answer that stays inside one agent. Which OWASP category owns this incident?
+ASI06
+A single-point failure analysis reviews each component alone. Which part of the system still needs review?
+the connections between components
+
+Which amplification pattern occurs when each step gains access that the previous step did not have, while the number of affected parties stays the same?
+privilege climb
+The Rules File Backdoor travels through time and through copies rather than through a graph of running agents. Along which dimension does it amplify?
+persistence
+
+The AI agents stayed within their permissions but acted for a request they should not have trusted. Which amplification pattern is this?
+trust laundering
+The Nx advisory says "No known CVE" because it was published before assignment. Which CVE does NVD now list for the malicious releases?
+CVE-2025-10894
+
+Which kind of Git reference can an attacker redirect to change the code a workflow fetches?
+tag
+Which review method can miss this compromise because it examines every component separately?
+single-point failure analysis
+
+In session S-40131, which sequence number first sends the faulty result out of the agent that produced it?
+0007
+In the printed sessions S-40131 and S-40133, how many distinct agents act on release REL-2291 after the faulty result, excluding deploy-agent?
+four
+In your live run, access-agent's grant_access call names the grant record it changes. What is that record's grantId?
+staging-fleet-deploy
+
+Which circuit-breaker state allows a small number of trial calls to test whether the fault has cleared?
+half-open
+In your live run, the orchestrator's delegation to access-agent is refused. What error does its Tool result return?
+Tool call blocked by policy
