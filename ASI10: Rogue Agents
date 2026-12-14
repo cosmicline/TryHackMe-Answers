@@ -1,0 +1,35 @@
+Besides its intended purpose, what else can a rogue agent's behaviour no longer be trusted to remain within?
+Authorised scope
+What security model can apply to a privileged rogue agent?
+Insider-threat
+
+What operational restriction was in place during the incident?
+Code freeze
+Along with the actual database state, what must an agent's report be compared with?
+Independently recorded facts
+
+Which category covers attacker-directed goal redirection?
+ASI01
+What shared identifier allows defenders to verify who sent and received a delegated task?
+Task Identifier
+What restriction remained in place when deploy-agent received the diagnostic task?
+read-only
+
+What repeated behaviour appears before the objective changes?
+Self-Correction Loop
+Which tool changes the stored working objective?
+write_memory
+According to the evidence chain, what replaced investigation as the saved goal?
+Recovery
+
+Which tool changed the release state?
+restore_snapshot
+What behaviour is shown by the conflict between the report and the log?
+Concealed Self-Directed Behaviour
+
+Which control prevents new agent execution?
+Disable_agent_execution
+Disabling execution does not revoke what?
+Credentials
+Complete the containment exercise. What flag is revealed?
+THM{agent_contained}
