@@ -1,0 +1,26 @@
+What is the first timestamp at which a non-macOS device signed into Marcus Webb's account? (Format: YYYY-MM-DD HH:MM:SS)
+2026-08-27 12:28:31
+Just after logging in, the attacker accessed a large number of emails within the first few minutes of the session. How many emails were accessed during this window?
+22
+What subject line does the attacker's inbox rule match on?
+invoice
+How much time elapsed between the malicious inbox rule being created and a matching reply email arriving in the mailbox? (e.g. 2 minutes 51 seconds)
+10 minutes 59 seconds
+Marcus Webb's account logged a Teams message that had a link attached to it. What file did this link reference?
+Meridian_Invoice_Batch_Aug2026.pdf
+What operating system was used in the suspicious sign-in to David Chen's account?
+Linux
+What IP address was used in this same sign-in?
+91.219.237.88
+How much time passed between this message being created and the suspicious sign-in to David Chen's account? (e.g. 2 minutes 51 seconds)
+23 minutes 26 seconds
+The file the attacker downloaded from David Chen's account was legitimately modified earlier that day. At what time? (Format: YYYY-MM-DD HH:MM:SS)
+2026-08-27 08:27:03
+What file stored on the Leadership site had a sensitivity label applied to it by the organization's data governance, prior to the incident?
+Q4_Board_Financial_Summary.xlsx
+What file did the attacker create an external sharing link for?
+Vendor_Onboarding_Notes.docx
+What external email address was granted access to this file?
+d.reynolds88@protonmail.com
+According to the emails, what is the subject line of the notification sent to this external address by the sharing application?
+David Chen shared "Vendor_Onboarding_Notes.docx" with you
