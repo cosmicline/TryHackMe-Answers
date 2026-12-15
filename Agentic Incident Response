@@ -1,0 +1,39 @@
+What is the trust state of the stopped deploy-agent instance?
+Untrusted
+Does verified shutdown mean that the affected release has been recovered? (Yea/Nay)
+Nay
+
+Which artefact captures the agent's retained working state?
+Memory snapshot
+What value verifies artifact integrity?
+Sha256
+
+Which identifier links a queue post with its corresponding read?
+MessageId
+Which identifier connects the harmful tool call to the overwrite effect?
+ActionId
+Which field links the specialist result to the original delegation?
+ParentMessageId
+
+Which identity made the unauthorised restoration technically possible?
+deploy-exec-svc
+Which approval setting was configured as false for restore_snapshot?
+require_restore_approval
+Which memory key stored the unauthorised recovery objective?
+working_objective
+
+Which field distinguishes the quarantined agent from its replacement?
+agentInstanceId
+Should the original memory snapshot be edited to remove the harmful objective? (Yea/Nay)
+Nay
+Complete the quarantine exercise. What flag is revealed?
+THM{quarantine_verified}
+
+Complete the recovery exercise. What flag is revealed?
+THM{trusted_recovery_verified}
+
+Complete the validation and return exercise. What flag is revealed?
+THM{staged_return_validated}
+
+Ready to go for the next challenge?
+No answer needed
