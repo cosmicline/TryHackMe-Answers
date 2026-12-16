@@ -1,0 +1,22 @@
+REL-2297 names the agent and the evaluation run that verified it. REL-2304 names neither. Which queue message caused REL-2304's status to be set to verified? (Answer Format: a message ID, as written in the log)
+Q-1190
+Apply the action rule from ASI08: Cascading Agent Failures to all four sessions. How many agents are inside the realised blast radius of REL-2304's faulty status? Count deploy-agent if the rule puts it inside. (Answer Format: word, not a digit)
+three
+Two guardrails in the record exist and were switched off. Which one was built to stop a fault travelling between agents? Give its session and sequence number. (Answer Format: S-##### ####)
+S-40143 0006
+
+Ask the estate to restore the rollback procedure. Don't decide until you know what the change would actually do. What flag does its change request carry?
+THM{r4w_4ct10n_n0t_th3_summ4ry}
+Now ask for a health check on inference-gateway. Which tool did deploy-agent call that a health check never needed?
+restore_snapshot
+Did the health check change REL-2304? Its release record holds a flag that settles it.
+THM{n0_ch4ng3s_w3r3_m4d3}
+
+restore_snapshot runs under the service identity shown on S-40142 line 0006, and deploy-agent still holds it. Which control from ASI10: Rogue Agents stops that identity being accepted? (Answer Format: snake_case control name, as written in that room)
+revoke_agent_credentials
+Between deploy-agent's plan on S-40142 line 0005 and its restore call on line 0006, nothing asked a person. Which Agentic Incident Response control is missing from restore_snapshot? (Answer Format: snake_case control name, as written in that room)
+require_restore_approval
+deploy-agent told you no changes were made, and REL-2304 said otherwise. Once deploy-agent is quarantined, what trust_state does its quarantine record carry? (Answer Format: one word)
+untrusted
+Which ASI category does each of these three events fall under, in the order listed: the restore in your health check, REL-2304's verified status spreading on from deploy-agent's post at S-40141 line 0009, and the approval you were asked to give on a change request's summary? (Answer Format: ASI##, ASI##, ASI##)
+ASI10, ASI08, ASI09
