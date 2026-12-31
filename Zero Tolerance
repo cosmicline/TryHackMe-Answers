@@ -1,0 +1,28 @@
+What is the hostname where the Initial Access occurred?
+JP-BROWN-WS
+What MITRE ATT&CK sub-technique ID describes the initial code execution method on the beachhead?
+T1204.002
+What is the full path of the malicious file that led to Initial Access?
+C:\Users\jp.brown\Downloads\TravisClart_Resume.pdf.lnk
+What is the full path to the LOLBin abused by the attacker for Initial Access?
+C:\Windows\System32\mshta.exe
+What is the IP address of the attacker's Command & Control server?
+10.10.14.174
+What is the full path of the process responsible for the C2 beaconing?
+C:\Windows\Temp\RuntimeBroker.exe
+What is the full registry path that the threat actor modified for persistence on the beachhead host?
+HKCU\Software\Microsoft\Windows\CurrentVersion\Run\SystemMonitor
+What tool and parameter did the threat actor use for credential dumping?
+Invoke-Mimikatz -DumpCreds
+The threat actor used PowerShell to weaken endpoint defenses. What specific parameter did they attempt to change?
+DisableRealtimeMonitoring
+The threat actor used a remote administration tool to execute commands on another machine. What is the PID of the process that initiated the remote execution?
+6612
+At what time did the threat actor successfully log in to the remote system from the beachhead?
+2025-11-14 05:19:42
+What is the full path of the PowerShell script used by the threat actor to collect data?
+C:\Windows\Temp\Setup-BackupServer.ps1
+What are the first four file extensions targeted by this script for collection?
+.bak, .backup, .sql, .mdb
+What is the full path to the staged file containing collected files?
+C:\Users\bkup-svc\AppData\Local\Temp\sysbackup_20251114.dat
