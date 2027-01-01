@@ -1,0 +1,20 @@
+Review the web logs for the unusual POST request associated with the start of the incident. What URI path was requested? Submit the complete path beginning with a forward slash.
+/portal/status.aspx
+Inspect the same suspicious POST event and examine the client details recorded with it. Which source IP submitted the request? Submit the IP address only.
+10.81.73.36
+Correlate the suspicious web request with Windows logons on AUR-WEB01. Which non-system account received a batch logon shortly before the request?
+svc-webapp
+What Windows logon type was recorded for that batch logon?
+4
+After the web-server activity, review Windows group-membership changes involving the Portal Application Service account. Which privileged group was modified? Submit the group name exactly as recorded.
+FS-Admins
+Inspect the same group-membership event. Which user performed the change? Submit the username only.
+a.ng
+Continue into successful logon events on the file server during the short window after the group change. Which non-built-in account generated both network and remote-interactive logon types? Submit the account name only.
+svc-webapp
+Inspect the successful logons for that account. Which numeric LogonType identifies the remote-interactive session? Submit the number only.
+10.81.112.251
+Use the source IP from the suspicious POST as the source-side pivot and correlate RDP activity in the short incident window. Which destination IP is associated with the sustained connection rather than the immediately reset attempts? Submit the IP address only.
+10
+Inspect the sustained RDP connection identified in the previous step. What resp_bytes value records the data returned by the destination? Submit digits only.
+181717
