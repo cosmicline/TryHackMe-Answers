@@ -1,0 +1,20 @@
+When did j.mercer access the off-limits directory, in UTC? (Answer format: YYYY-MM-DD HH:MM:SS)
+2026-08-21 14:14:34
+What is the first file j.mercer accessed outside his job scope?
+Talon_SOW_signed.pdf
+What is the name of the archive that j.mercer created to store sensitive company data?
+Q3_Docs.7z
+In which directory did j.mercer stage the archive? (Answer format: C:\Path\To\Directory)
+C:\Users\j.mercer\Desktop
+What is the last Google search that j.mercer performed on the day of the incident?
+how to send a large file
+Locate the web-based file transfer service j.mercer used. When was the transfer sent, in UTC? (Answer format: YYYY-MM-DD HH:MM:SS)
+2026-08-21 14:23:07
+What was the last search term that j.mercer queried in File Explorer?
+signed
+At what time did j.mercer clear his Recent Items list, in UTC? (Answer format: YYYY-MM-DD HH:MM:SS)
+2026-08-21 14:23:23
+Recover the exfiltrated archive. What is its size in bytes?
+27923
+Recover the exfiltrated files. Who is identified as Silverline's primary competitor on the Talon program?
+Halvorsen Systems
